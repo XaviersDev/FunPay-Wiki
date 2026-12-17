@@ -88,6 +88,8 @@ $(document).ready(function() {
 		e.preventDefault();
 		iskat(true);
 	});
+	var zapros = location.search.match(/[?&]q=([^&]*)/);
+	if (zapros) { $('#q').val(decodeURIComponent(zapros[1].replace(/\+/g, ' '))); iskat(true); }
 
 	$('a[href^="#"]').not('[data-toggle]').click(function(e) {
 		var kuda = $(this).attr('href');

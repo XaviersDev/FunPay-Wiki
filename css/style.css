@@ -171,3 +171,11 @@ body { line-height: 1.55; padding-top: 86px; }
 .tablica th { background: #fff22a; background: -webkit-linear-gradient(#fff22a, #fffcbf); background: linear-gradient(#fff22a, #fffcbf); }
 .zhelt-knopka { background: #fff22a; background: -webkit-linear-gradient(#fff22a, #fffcbf); background: linear-gradient(#fff22a, #fffcbf); }
 .zhelt-knopka:hover { background: #fff22a; }
+.rv-tiho { display: block; overflow: hidden; height: 58px; line-height: 58px; text-align: center; font-size: 11px; color: #9a9a9a !important; text-decoration: none !important; opacity: 0; filter: alpha(opacity=0); -webkit-transition: opacity .4s; transition: opacity .4s; }
+.rv-tiho:hover { opacity: .5; filter: alpha(opacity=50); }
+.stranica .statya h1 { margin: 4px 0 10px; font-size: 30px; font-weight: bold; color: #111; }
+.kroshki { margin: 0 0 14px; padding: 6px 12px; font-size: 12px; background: #fff; border: 1px solid #e3e3e3; }
+.kroshki > li + li:before { content: "\203A\00a0"; color: #aaa; }
+.listat { overflow: hidden; margin: -8px 0 24px; font-size: 13px; }
+.stranica .bok { position: static; }
+.bok-zag a { color: #111; }

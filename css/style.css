@@ -163,3 +163,11 @@ body { line-height: 1.55; padding-top: 86px; }
 .tablica > tbody > tr > td, .tablica > tbody > tr > th { padding: 7px 12px; border-top: 0; border-bottom: 1px solid #eee; }
 .table-striped > tbody > tr:nth-of-type(odd) { background: #fcfcf6; }
 .katalog { -webkit-border-radius: 0; border-radius: 0; border-left: 0; border-right: 0; }
+
+.shapka .navbar-brand .logo { display: inline-block; margin: -4px 4px 0 0; vertical-align: middle; -webkit-border-radius: 6px; border-radius: 6px; }
+.polosa { background: #fefcbf; color: #3a3300; border-top: 1px solid #f3eb8a; border-bottom: 1px solid #f3eb8a; }
+.polosa a { color: #3a3300; }
+.razdel-zag span { background: #fff22a; background: -webkit-linear-gradient(#fff22a, #fff77a 55%, #fffcbf); background: linear-gradient(#fff22a, #fff77a 55%, #fffcbf); }
+.tablica th { background: #fff22a; background: -webkit-linear-gradient(#fff22a, #fffcbf); background: linear-gradient(#fff22a, #fffcbf); }
+.zhelt-knopka { background: #fff22a; background: -webkit-linear-gradient(#fff22a, #fffcbf); background: linear-gradient(#fff22a, #fffcbf); }
+.zhelt-knopka:hover { background: #fff22a; }

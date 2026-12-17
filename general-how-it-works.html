@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как устроен баланс - FunPay вики</title>
+<meta name="description" content="Что такое баланс FunPay и почему он не кошелёк. В разделе &quot;Баланс&quot; видно, сколько у вас денег, и вся история операций. Нажмите на любую операцию что бы...">
+<link rel="canonical" href="https://www.funpay.wiki/general-how-it-works">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo-32.png">
+<link rel="apple-touch-icon" href="img/logo-180.png">
+<meta name="theme-color" content="#ff7a00">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="funpay.wiki">
+<meta property="og:title" content="Как устроен баланс">
+<meta property="og:description" content="Что такое баланс FunPay и почему он не кошелёк. В разделе &quot;Баланс&quot; видно, сколько у вас денег, и вся история операций. Нажмите на любую операцию что бы...">
+<meta property="og:url" content="https://www.funpay.wiki/general-how-it-works">
+<meta property="og:image" content="https://www.funpay.wiki/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.funpay.wiki/img/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Как устроен баланс","description":"Что такое баланс FunPay и почему он не кошелёк. В разделе \"Баланс\" видно, сколько у вас денег, и вся история операций. Нажмите на любую операцию что бы...","url":"https://www.funpay.wiki/general-how-it-works","mainEntityOfPage":"https://www.funpay.wiki/general-how-it-works","inLanguage":"ru","image":"https://www.funpay.wiki/img/og.png","datePublished":"2026-12-17","dateModified":"2026-12-17","author":{"@type":"Organization","name":"FP Tools","url":"https://funpay.tools/"},"publisher":{"@type":"Organization","name":"FP Tools","url":"https://funpay.tools/","logo":{"@type":"ImageObject","url":"https://www.funpay.wiki/img/logo-180.png"}},"isPartOf":{"@type":"WebSite","name":"Вики по FunPay","url":"https://www.funpay.wiki/"},"about":{"@type":"Thing","name":"FunPay"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Вики по FunPay","item":"https://www.funpay.wiki/"},{"@type":"ListItem","position":2,"name":"Общие вопросы","item":"https://www.funpay.wiki/#g-О"},{"@type":"ListItem","position":3,"name":"Как устроен баланс","item":"https://www.funpay.wiki/general-how-it-works"}]}]}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body id="top">
+<div class="navbar navbar-fixed-top shapka">
+<div class="container"><div class="shapka-in">
+  <div class="navbar-header">
+    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu"><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+    <a class="navbar-brand" href="./">Путеводитель по FunPay</a>
+  </div>
+  <div class="collapse navbar-collapse" id="menu">
+    <form class="navbar-form navbar-left poisk" id="sf" action="./" method="get" role="search">
+      <input type="text" class="form-control input-sm" id="q" name="q" placeholder="поиск">
+      <button type="submit" class="btn btn-default btn-sm knopka">Найти</button>
+    </form>
+    <ul class="nav navbar-nav navbar-right">
+      <li><a href="./#g-О"><img src="img/ico/pokupka.svg" width="22" height="22" alt=""> <u>Покупателям</u></a></li>
+      <li><a href="./#g-С"><img src="img/ico/spor.svg" width="22" height="22" alt=""> <u>Споры</u></a></li>
+      <li><a href="./#g-П"><img src="img/ico/rabota.svg" width="22" height="22" alt=""> <u>Продавцам</u></a></li>
+      <li><a href="fp-tools" class="fpt-link"><b>FP Tools</b></a></li>
+    </ul>
+    <a class="rv-tiho hidden-xs hidden-sm" href="http://rangervlad.com/" target="_blank">при поддержке RangerVlad</a>
+  </div>
+</div></div>
+</div>
+
+<div class="container glavnaya stranica">
+<ol class="breadcrumb kroshki"><li><a href="./">Вики по FunPay</a></li><li><a href="./#g-О">Общие вопросы</a></li><li class="active">Деньги</li></ol>
+<div class="row">
+  <div class="col-md-9">
+    <div class="panel panel-default statya"><div class="panel-body">
+      <div class="put">Общие вопросы &rsaquo; Деньги</div>
+      <h1>Как устроен баланс</h1>
+      <p class="lead-text">Что такое баланс FunPay и почему он не кошелёк.</p><p>В разделе "Баланс" видно, сколько у вас денег, и вся история операций. Нажмите на любую операцию что бы увидеть детали. Деньги с баланса можно потратить на заказ или вывести.</p>
+<p>Каждая покупка в истории - это две записи:</p>
+<ol><li><b>Пополнение</b>: здесь берёт комиссию платёжная система.</li><li><b>Оплата заказа с баланса</b>: здесь берёт комиссию FunPay.</li></ol>
+<div class="vazhno"><span class="metka metka-chern">Важно</span><p>FunPay не банк и не платёжная система. Счетов он не ведёт, а просто проводит оплату между покупателем и продавцом, сам в сделке не участвует (п. 4.14). Поэтому нельзя гонять через него деньги без покупок, менять одну платёжку на другую или заниматься кардингом. За такое блокируют все аккаунты и деньги не выплачивают (п. 1.11).</p></div>
+<p>И не копите на балансе. Он для покупки и вывода, хранить там деньги не надо.</p>
+    </div></div>
+    <div class="listat"><a class="pull-left" href="general-payment-problems">&larr; Не проходит оплата</a><a class="pull-right" href="general-pay-from-balance">Оплата с баланса &rarr;</a></div>
+  </div>
+  <div class="col-md-3">
+    <div class="bok"><div class="bok-zag">Деньги</div><ul class="list-unstyled"><li><a href="general-pay-from-balance">Оплата с баланса</a></li><li><a href="general-deposit">Пополнение баланса</a></li><li><a href="general-withdrawal">Вывод денег</a></li><li><a href="general-withdrawal-delay">Задержка на вывод 48 часов</a></li><li><a href="general-identification">Идентификация</a></li><li><a href="general-commissions">Комиссии</a></li><li><a href="general-taxes">Налоги с продаж</a></li></ul>
+    <div class="bok-zag" style="margin-top:14px"><a href="./">Все статьи</a></div></div>
+  </div>
+</div>
+<div class="podval">
+  <table width="100%"><tr>
+    <td width="300"><img src="img/shtamp.svg" width="86" height="40" align="left" style="margin-right:10px" alt="">Сделано в <a href="https://funpay.tools/" target="_blank">FP Tools</a><br><small>Созданно при поддержке <a href="http://rangervlad.com/" target="_blank" class="rv"><img src="img/rangervlad.webp" width="18" height="18" alt=""> RangerVlad</a></small></td>
+    <td>Неофициальный путеводитель. FunPay к нему отношения не имеет, правила площадки всегда на <a href="https://funpay.com/trade/info" target="_blank">funpay.com/trade/info</a>.</td>
+    <td width="160" align="right"><a href="./"><img src="img/znak.svg" width="150" height="46" alt="На главную"></a></td>
+  </tr></table>
+</div>
+
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>
